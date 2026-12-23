@@ -41,6 +41,14 @@ streamlit run app.py
 
 Se abrirá automáticamente en `http://localhost:8501`.
 
+<img width="1827" height="1069" alt="Demo en local" src="https://github.com/user-attachments/assets/55c370f0-3a6d-4220-aac9-7d3052d2cb34" />
+
+<img width="1556" height="1069" alt="Ejemplo demo 1a" src="https://github.com/user-attachments/assets/d07e8277-a326-4bd5-913b-90953789f1aa" />
+
+<img width="1295" height="1046" alt="Ejemplo demo 1b" src="https://github.com/user-attachments/assets/a00b78bf-9ee1-41e8-8445-11f14e0494a8" />
+
+
+
 ### En la nube (Streamlit Community Cloud)
 
 https://derivaciones-ucchristus-jnddda35vnyhzlmhxnf7qu.streamlit.app/
