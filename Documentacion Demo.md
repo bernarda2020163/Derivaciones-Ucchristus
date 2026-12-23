@@ -49,7 +49,7 @@ Se abrirá automáticamente en `http://localhost:8501`.
 
 
 
-### En la nube (Streamlit Community Cloud)
+### En la nube (Streamlit Community Cloud) share.streamlit.io
 
 https://derivaciones-ucchristus-jnddda35vnyhzlmhxnf7qu.streamlit.app/
 
