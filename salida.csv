@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Vive con su familia y trabaja'.,0.39
+DER-002,Otra,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Evaluación de rinitis alérgica esta'.,0.36
+DER-003,Salud mental,Revisión humana,Incertidumbre en urgencia (0.37); pasa a revisión humana. Dato: 'No tiene alergias conocidas a medic'.,0.37
+DER-004,Traumatología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Control posoperatorio de rodilla a'.,0.38
+DER-005,Otra,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.43
+DER-006,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Vómitos con sangre y dolor abdomina'.,0.75
+DER-007,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Dificultad progresiva para tragar a'.,0.42
+DER-008,Cardiología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Control anual de paciente [NOMBRE_A'.,0.38
+DER-009,Dermatología,Revisión humana,"Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Verrugas en las manos, sin dolor'.",0.36
+DER-010,Salud mental,Urgente,Modelo detecta patrón urgente; dato del texto: 'Refiere ideas de quitarse la vida'.,0.75
+DER-011,Cardiología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Sin dolor de pecho ni falta'.,0.4
+DER-012,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] el ce'.,0.39
+DER-013,Cardiología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Se conversó con la persona y'.,0.39
+DER-014,Dermatología,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'No tiene alergias conocidas a medic'.,0.43
+DER-015,Traumatología,Urgente,Señal de alarma activa (fractura expuesta); dato del texto: 'Fractura expuesta de tibia tras una'.,0.9
+DER-016,Traumatología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.42
+DER-017,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Control de depresión estable con tr'.,0.36
+DER-018,Otra,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'No tiene alergias conocidas a medic'.,0.41
+DER-019,Dermatología,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Toma sus medicamentos habituales se'.,0.43
+DER-020,Otra,Revisión humana,Incertidumbre en urgencia (0.45); pasa a revisión humana. Dato: 'Bocio que creció en los últimos'.,0.45
+DER-021,Salud mental,Revisión humana,Incertidumbre en urgencia (0.37); pasa a revisión humana. Dato: 'Se registran peso y talla en'.,0.37
+DER-022,Dermatología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] el ce'.,0.39
+DER-023,Dermatología,Urgente,Señal de alarma activa (erupción extensa con fiebre alta y ampolla); dato del texto: 'No tiene alergias conocidas a medic'.,0.9
+DER-024,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Dolor de rodilla derecha con bloque'.,0.41
+DER-025,Gastroenterología,Revisión humana,"Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Control de colon irritable estable,'.",0.38
+DER-026,Cardiología,Urgente,Señal de alarma activa (desmayo súbito esta mañana con palpitacion); dato del texto: 'Vive con su familia y trabaja'.,0.9
+DER-027,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Deposiciones negras y mareos desde'.,0.75
+DER-028,Salud mental,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Estrés laboral leve'.,0.4
+DER-029,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.37); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] el ce'.,0.37
+DER-030,Salud mental,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Se solicita evaluación por el espec'.,0.38
+DER-031,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Crisis de angustia cada semana con'.,0.4
+DER-032,Salud mental,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.38
+DER-033,Dermatología,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.43
+DER-034,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Vómitos con sangre y dolor abdomina'.,0.75
+DER-035,Traumatología,Urgente,Señal de alarma activa (fractura expuesta); dato del texto: 'Fractura expuesta de tibia tras una'.,0.9
+DER-036,Otra,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Se solicita evaluación por el espec'.,0.4
+DER-037,Traumatología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Dolor de rodilla izquierda con bloq'.,0.38
+DER-038,Otra,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.41
+DER-039,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Se entregaron indicaciones generale'.,0.75
+DER-040,Cardiología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Paciente [NOMBRE_ANONIMIZADO] opres'.,0.75
+DER-041,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Toma sus medicamentos habituales se'.,0.41
+DER-042,Dermatología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Psoriasis extensa que no responde a'.,0.39
+DER-043,Cardiología,Urgente,Señal de alarma activa (desmayo súbito esta mañana con palpitacion); dato del texto: 'Se conversó con la persona y'.,0.9
+DER-044,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Se adjuntan los exámenes de laborat'.,0.38
+DER-045,Otra,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.43
+DER-046,Cardiología,Preferente,"Clasificado Preferente para Cardiología; dato: 'Soplo cardíaco nuevo en el control,'.",0.69
+DER-047,Dermatología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Acné leve'.,0.42
+DER-048,Dermatología,Revisión humana,Incertidumbre en urgencia (0.37); pasa a revisión humana. Dato: 'Control por palpitaciones frecuente'.,0.37
+DER-049,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Dolor lumbar con irradiación a la'.,0.41
+DER-050,Salud mental,Urgente,Modelo detecta patrón urgente; dato del texto: 'Refiere ideas de quitarse la vida'.,0.75
+DER-051,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Dolor abdominal recurrente y baja d'.,0.75
+DER-052,Otra,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.42
+DER-053,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.34); pasa a revisión humana. Dato: 'Se registran peso y talla en'.,0.34
+DER-054,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Dolor abdominal recurrente y baja d'.,0.36
+DER-055,Traumatología,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Dolor lumbar con irradiación a la'.,0.43
+DER-056,Otra,Urgente,Modelo detecta patrón urgente; dato del texto: 'Bocio que creció en los últimos'.,0.75
+DER-057,Cardiología,Revisión humana,Incertidumbre en urgencia (0.44); pasa a revisión humana. Dato: 'Vive con su familia y trabaja'.,0.44
+DER-058,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.4
+DER-059,Cardiología,Revisión humana,Incertidumbre en urgencia (0.44); pasa a revisión humana. Dato: 'Se conversó con la persona y'.,0.44
+DER-060,Dermatología,Urgente,Señal de alarma activa (erupción extensa con fiebre alta y ampolla); dato del texto: 'Erupción extensa con fiebre alta y'.,0.9
+DER-061,Dermatología,Preferente,Clasificado Preferente para Dermatología; dato: 'No tiene alergias conocidas a medic'.,0.6
+DER-062,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Molestia leve de codo por trabajo'.,0.41
+DER-063,Cardiología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Se solicita evaluación por el espec'.,0.36
+DER-064,Cardiología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.42
+DER-065,Traumatología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Dolor de hombro persistente que lim'.,0.4
+DER-066,Salud mental,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'Vive con su familia y trabaja'.,0.43
+DER-067,Traumatología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Esguince de tobillo hace dos semana'.,0.36
+DER-068,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Deposiciones negras y mareos desde'.,0.75
+DER-069,Traumatología,Urgente,Señal de alarma activa (fractura expuesta); dato del texto: 'Fractura expuesta de tibia tras una'.,0.9
+DER-070,Cardiología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Paciente [NOMBRE_ANONIMIZADO] opres'.,0.75
+DER-071,Salud mental,Urgente,Modelo detecta patrón urgente; dato del texto: 'Se solicita evaluación por el espec'.,0.75
+DER-072,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.35); pasa a revisión humana. Dato: 'Control de dermatitis atópica estab'.,0.35
+DER-073,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Se conversó con la persona y'.,0.4
+DER-074,Traumatología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.38
+DER-075,Traumatología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.36
+DER-076,Traumatología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] el ce'.,0.42
+DER-077,Cardiología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] opres'.,0.36
+DER-078,Cardiología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.39
+DER-079,Otra,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Mareos con zumbido en el oído'.,0.4
+DER-080,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.4
+DER-081,Traumatología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Molestia leve de codo por trabajo'.,0.39
+DER-082,Cardiología,Urgente,Señal de alarma activa (desmayo súbito esta mañana con palpitacion); dato del texto: 'Desmayo súbito esta mañana con palp'.,0.9
+DER-083,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Control posoperatorio de rodilla a'.,0.41
+DER-084,Traumatología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Cuenta con red de apoyo familiar'.,0.75
+DER-085,Salud mental,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Crisis de angustia cada semana con'.,0.39
+DER-086,Gastroenterología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Vómitos con sangre y dolor abdomina'.,0.75
+DER-087,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Dolor abdominal recurrente y baja d'.,0.41
+DER-088,Dermatología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Se registran peso y talla en'.,0.38
+DER-089,Traumatología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Dolor lumbar con pérdida de fuerza'.,0.75
+DER-090,Dermatología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.4
+DER-091,Cardiología,Revisión humana,"Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'Soplo cardíaco nuevo en el control,'.",0.38
+DER-092,Cardiología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.42
+DER-093,Traumatología,Revisión humana,Incertidumbre en urgencia (0.38); pasa a revisión humana. Dato: 'No tiene alergias conocidas a medic'.,0.38
+DER-094,Dermatología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'No tiene alergias conocidas a medic'.,0.39
+DER-095,Salud mental,Urgente,Modelo detecta patrón urgente; dato del texto: 'Refiere ideas de quitarse la vida'.,0.75
+DER-096,Traumatología,Revisión humana,Incertidumbre en urgencia (0.44); pasa a revisión humana. Dato: 'Dolor lumbar con irradiación a la'.,0.44
+DER-097,Traumatología,Revisión humana,Incertidumbre en urgencia (0.37); pasa a revisión humana. Dato: 'Molestia leve de codo por trabajo'.,0.37
+DER-098,Traumatología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Se adjuntan los exámenes de laborat'.,0.75
+DER-099,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.35); pasa a revisión humana. Dato: 'Reflujo ocasional que mejora con la'.,0.35
+DER-100,Cardiología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.39
+DER-101,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Dolor de talón al caminar desde'.,0.41
+DER-102,Otra,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Control anual de colesterol elevado'.,0.39
+DER-103,Salud mental,Preferente,Clasificado Preferente para Salud mental; dato: 'Ánimo bajo y poco sueño desde'.,0.63
+DER-104,Dermatología,Revisión humana,Incertidumbre en urgencia (0.43); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.43
+DER-105,Cardiología,Urgente,Modelo detecta patrón urgente; dato del texto: 'Hipertensión que no baja con dos'.,0.75
+DER-106,Cardiología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Solicita certificado de aptitud par'.,0.41
+DER-107,Traumatología,Revisión humana,Incertidumbre en urgencia (0.36); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.36
+DER-108,Dermatología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Se entregaron indicaciones generale'.,0.4
+DER-109,Dermatología,Preferente,Clasificado Preferente para Dermatología; dato: 'No tiene alergias conocidas a medic'.,0.71
+DER-110,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.34); pasa a revisión humana. Dato: 'Dificultad progresiva para tragar a'.,0.34
+DER-111,Otra,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Consulta por miopía y control de'.,0.42
+DER-112,Otra,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Control anual de colesterol elevado'.,0.41
+DER-113,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.39); pasa a revisión humana. Dato: 'Se conversó con la persona y'.,0.39
+DER-114,Otra,Urgente,Modelo detecta patrón urgente; dato del texto: 'Consulta por miopía y control de'.,0.75
+DER-115,Cardiología,Revisión humana,Incertidumbre en urgencia (0.42); pasa a revisión humana. Dato: 'Control por palpitaciones frecuente'.,0.42
+DER-116,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'Cuenta con red de apoyo familiar'.,0.41
+DER-117,Gastroenterología,Revisión humana,Incertidumbre en urgencia (0.40); pasa a revisión humana. Dato: 'Paciente [NOMBRE_ANONIMIZADO] el ce'.,0.4
+DER-118,Dermatología,Urgente,Señal de alarma activa (erupción extensa con fiebre alta y ampolla); dato del texto: 'Erupción extensa con fiebre alta y'.,0.9
+DER-119,Traumatología,Revisión humana,Incertidumbre en urgencia (0.41); pasa a revisión humana. Dato: 'La persona prefiere ser contactada'.,0.41
+DER-120,Cardiología,Preferente,Clasificado Preferente para Cardiología; dato: 'Vive con su familia y trabaja'.,0.59
